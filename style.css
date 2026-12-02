@@ -1,0 +1,217 @@
+/* CORES: mude aqui e o site inteiro muda */
+:root {
+  --preto: #14110f;
+  --cinza-escuro: #2b2f36;
+  --creme: #f5efe6;
+  --branco: #ffffff;
+  --caramelo: #c8955a;
+  --caramelo-escuro: #a97a43;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: var(--creme);
+  color: var(--preto);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* TOPO */
+.topbar {
+  background: var(--preto);
+  color: var(--creme);
+  text-align: center;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.header {
+  background: var(--branco);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 32px;
+  border-bottom: 1px solid #e5ddd0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+}
+
+.logo img {
+  width: 48px;
+  height: 48px;
+}
+
+.menu {
+  display: flex;
+  gap: 24px;
+}
+
+.menu a:hover {
+  color: var(--caramelo-escuro);
+}
+
+/* BANNER */
+.hero {
+  background: var(--preto);
+  color: var(--creme);
+  text-align: center;
+  padding: 90px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  margin-bottom: 24px;
+  opacity: 0.8;
+}
+
+.botao {
+  display: inline-block;
+  background: var(--caramelo);
+  color: var(--preto);
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.botao:hover {
+  background: var(--caramelo-escuro);
+}
+
+/* CATEGORIAS */
+.categorias {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  padding: 32px 20px;
+  flex-wrap: wrap;
+}
+
+.categorias a {
+  background: var(--branco);
+  padding: 16px 32px;
+  border-radius: 8px;
+  border: 1px solid #e5ddd0;
+}
+
+.categorias a:hover {
+  border-color: var(--caramelo);
+}
+
+/* CARDAPIO */
+.secao {
+  padding: 32px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.secao h2 {
+  margin-bottom: 20px;
+}
+
+.cardapio {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--branco);
+  border-radius: 10px;
+  padding: 16px;
+  border: 1px solid #e5ddd0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.card .foto {
+  background: var(--cinza-escuro);
+  color: var(--creme);
+  height: 140px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card .preco {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* BENEFICIOS E NEWSLETTER */
+.beneficios {
+  background: var(--cinza-escuro);
+  color: var(--creme);
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 28px 20px;
+  text-align: center;
+}
+
+.newsletter {
+  text-align: center;
+  padding: 48px 20px;
+}
+
+.newsletter h2 {
+  margin-bottom: 16px;
+}
+
+.newsletter input {
+  padding: 12px;
+  width: 260px;
+  border-radius: 6px;
+  border: 1px solid #cfc4b2;
+  margin-right: 8px;
+}
+
+/* RODAPE */
+.rodape {
+  background: var(--preto);
+  color: var(--creme);
+  text-align: center;
+  padding: 24px;
+  font-size: 14px;
+}
+
+/* CELULAR */
+@media (max-width: 700px) {
+  .header {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .menu {
+    gap: 14px;
+    font-size: 14px;
+  }
+  .hero h1 {
+    font-size: 28px;
+  }
+}

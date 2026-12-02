@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Faça uma encomenda na BlackFeather Coffee."
+    />
+
+    <title>Encomendas | BlackFeather Coffee</title>
+
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="../imgs/NoBackground/Ícone_Branco_de_Pássaro_Minimalista-removebg-preview.png"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../css/encomendas.css" />
+  </head>
+
+  <body>
+    <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
+    <!-- HEADER -->
+    <header class="header">
+      <a href="./index.html" class="logo">
+        <img
+          class="logo-icon"
+          src="../imgs/favicon_io/favicon-32x32.png"
+          alt="Logo BlackFeather"
+        />
+
+        <span class="logo-text">
+          <span class="logo-name">BlackFeather</span>
+          <span class="logo-subtitle">COFFEE</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="./index.html#inicio">Início</a>
+        <a href="./index.html#experiencia">Experiência</a>
+        <a href="./index.html#cardapio">Cardápio</a>
+        <a href="./index.html#sobre">Sobre</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="./index.html#cardapio" class="header-button">
+          Nosso café
+        </a>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <!-- INTRODUÇÃO -->
+      <section class="order-hero">
+        <div class="order-hero-content">
+          <span class="eyebrow">Encomendas</span>
+
+          <h1>
+            Planeje seu momento
+            <span>com a BlackFeather.</span>
+          </h1>
+
+          <p>
+            Precisa de uma quantidade maior de produtos para um evento,
+            reunião ou ocasião especial? Conte para nós o que você precisa.
+          </p>
+        </div>
+      </section>
+
+      <!-- FORMULÁRIO -->
+      <section class="order-section">
+        <div class="section-heading">
+          <span class="eyebrow">Faça sua solicitação</span>
+
+          <h2>Conte um pouco sobre sua encomenda.</h2>
+
+          <p>
+            Preencha as informações abaixo e nossa equipe poderá entender
+            melhor o seu pedido.
+          </p>
+        </div>
+
+        <form class="order-form">
+          <!-- DADOS DO CLIENTE -->
+          <fieldset class="form-group">
+            <legend>Seus dados</legend>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="nome">Nome</label>
+
+                <input
+                  type="text"
+                  id="nome"
+                  name="nome"
+                  placeholder="Seu nome"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="email">E-mail</label>
+
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="seuemail@email.com"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="telefone">Telefone</label>
+
+                <input
+                  type="tel"
+                  id="telefone"
+                  name="telefone"
+                  placeholder="(00) 00000-0000"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="pessoas">Quantidade de pessoas</label>
+
+                <input
+                  type="number"
+                  id="pessoas"
+                  name="pessoas"
+                  min="1"
+                  placeholder="Ex.: 30"
+                  required
+                />
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- DETALHES -->
+          <fieldset class="form-group">
+            <legend>Detalhes da encomenda</legend>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="tipo">Tipo de encomenda</label>
+
+                <select id="tipo" name="tipo" required>
+                  <option value="" selected disabled>
+                    Selecione uma opção
+                  </option>
+
+                  <option value="evento">Evento</option>
+                  <option value="reuniao">Reunião</option>
+                  <option value="festa">Festa</option>
+                  <option value="empresa">Empresa</option>
+                  <option value="outro">Outro</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="data">Data desejada</label>
+
+                <input
+                  type="date"
+                  id="data"
+                  name="data"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="produtos">Produtos de interesse</label>
+
+              <input
+                type="text"
+                id="produtos"
+                name="produtos"
+                placeholder="Ex.: cafés, doces, bolos..."
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="mensagem">Conte mais sobre sua encomenda</label>
+
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                rows="6"
+                placeholder="Descreva o que você está procurando..."
+              ></textarea>
+            </div>
+          </fieldset>
+
+          <div class="form-footer">
+            <p>
+              Ao enviar sua solicitação, nossa equipe entrará em contato
+              para conversar sobre os detalhes.
+            </p>
+
+            <button type="submit" class="order-button">
+              Enviar solicitação
+              <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- FRASE FINAL -->
+      <section class="quote">
+        <span class="quote-mark" aria-hidden="true">“</span>
+
+        <h2>Fique mais um pouco.</h2>
+
+        <p>O café pode esperar.</p>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-brand">
+        <span class="logo-name">BlackFeather</span>
+        <span class="logo-subtitle">COFFEE</span>
+      </div>
+
+      <p>Um café para ficar mais um pouco.</p>
+
+      <span class="copyright">
+        © 2026 BlackFeather Coffee
+      </span>
+    </footer>
+  </body>
+</html>

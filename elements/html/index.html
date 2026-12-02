@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="BlackFeather Coffee — café especial, ambiente confortável e momentos sem pressa."
+    />
+
+    <title>BlackFeather Coffee</title>
+
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="../imgs/NoBackground/Ícone_Branco_de_Pássaro_Minimalista-removebg-preview.png"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body>
+    <a href="#inicio" class="skip-link">
+      Pular para o conteúdo
+    </a>
+
+    <!-- HEADER -->
+
+    <header class="header">
+      <a href="#inicio" class="logo">
+        <img
+          class="logo-icon"
+          src="../imgs/favicon_io/favicon-32x32.png"
+          alt="Logo BlackFeather"
+        />
+
+        <span class="logo-text">
+          <span class="logo-name">BlackFeather</span>
+          <span class="logo-subtitle">COFFEE</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#sobre">Sobre</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="./encomendas.html" class="header-button">
+          Encomendas
+        </a>
+
+        <button
+          class="cart-button"
+          id="cart-button"
+          aria-label="Abrir carrinho"
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+            <path d="M3 6h18" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+
+          <span class="cart-count" id="cart-count" hidden>
+            0
+          </span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+
+      <section class="hero" id="inicio">
+        <div class="hero-content">
+          <span class="eyebrow">
+            BlackFeather Coffee
+          </span>
+
+          <h1>
+            Um café para
+            <span>ficar mais um pouco.</span>
+          </h1>
+
+          <p>
+            Café especial, ambiente confortável e momentos que
+            não precisam ter pressa.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#cardapio" class="button">
+              Conheça o cardápio
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <a href="#experiencia" class="hero-link">
+              Conheça a experiência
+              <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <div class="hero-image-overlay"></div>
+
+          <img
+            src="./imgs/coffee-hero.jpg"
+            alt="Café servido em uma mesa"
+          />
+
+          <div class="hero-image-label">
+            <span>01</span>
+
+            <p>
+              Seu momento começa aqui.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIÊNCIA -->
+
+      <section class="experience" id="experiencia">
+        <div class="section-heading">
+          <span class="eyebrow">
+            A experiência
+          </span>
+
+          <h2>
+            Mais que uma xícara.
+          </h2>
+
+          <p>
+            Criamos um espaço para você desacelerar,
+            respirar e aproveitar o momento.
+          </p>
+        </div>
+
+        <div class="experience-grid">
+          <article class="experience-card">
+            <span class="card-number">
+              01
+            </span>
+
+            <div class="card-icon" aria-hidden="true">
+              ☕
+            </div>
+
+            <h3>
+              Café especial
+            </h3>
+
+            <p>
+              Grãos selecionados e preparados
+              para valorizar cada detalhe.
+            </p>
+          </article>
+
+          <article class="experience-card featured">
+            <span class="card-number">
+              02
+            </span>
+
+            <div class="card-icon" aria-hidden="true">
+              ◌
+            </div>
+
+            <h3>
+              Sem pressa
+            </h3>
+
+            <p>
+              Um ambiente onde você pode simplesmente
+              sentar, conversar ou ficar em silêncio.
+            </p>
+          </article>
+
+          <article class="experience-card">
+            <span class="card-number">
+              03
+            </span>
+
+            <div class="card-icon" aria-hidden="true">
+              ✦
+            </div>
+
+            <h3>
+              Feito para você
+            </h3>
+
+            <p>
+              Do primeiro gole ao último detalhe,
+              tudo pensado para tornar sua pausa melhor.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SOBRE -->
+
+      <section class="about" id="sobre">
+        <div class="about-image">
+          <img
+            src="./imgs/coffee-about.jpg"
+            alt="Xícara de café"
+          />
+        </div>
+
+        <div class="about-content">
+          <span class="eyebrow">
+            Nossa ideia
+          </span>
+
+          <h2>
+            Algumas pausas fazem bem.
+          </h2>
+
+          <p>
+            A BlackFeather nasceu da ideia de que café
+            não precisa ser apenas uma bebida.
+          </p>
+
+          <p>
+            Pode ser uma pausa entre compromissos,
+            uma conversa que se estende ou alguns
+            minutos só para você.
+          </p>
+
+          <a href="#cardapio" class="text-link">
+            Conheça nosso cardápio
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- CARDÁPIO -->
+
+      <section class="menu-section" id="cardapio">
+        <div class="section-heading menu-heading">
+          <span class="eyebrow">
+            Nosso cardápio
+          </span>
+
+          <h2>
+            Feito para acompanhar
+            o seu momento.
+          </h2>
+
+          <p>
+            Escolha algo para acompanhar sua pausa.
+          </p>
+        </div>
+
+        <div
+          class="menu-filters"
+          id="menu-filters"
+          role="tablist"
+          aria-label="Filtrar produtos por categoria"
+        ></div>
+
+        <div
+          class="menu-grid"
+          id="lista-produtos"
+          aria-live="polite"
+        ></div>
+
+        <p
+          class="menu-empty"
+          id="menu-empty"
+          hidden
+        >
+          Nenhum produto nesta categoria.
+        </p>
+
+        <div class="menu-footer">
+          <a href="./encomendas.html" class="text-link">
+            Precisa de uma encomenda maior?
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- FRASE FINAL -->
+
+      <section class="quote">
+        <span
+          class="quote-mark"
+          aria-hidden="true"
+        >
+          “
+        </span>
+
+        <h2>
+          Fique mais um pouco.
+        </h2>
+
+        <p>
+          O café pode esperar.
+        </p>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+      <div class="footer-brand">
+        <span class="logo-name">
+          BlackFeather
+        </span>
+
+        <span class="logo-subtitle">
+          COFFEE
+        </span>
+      </div>
+
+      <p>
+        Um café para ficar mais um pouco.
+      </p>
+
+      <a href="./encomendas.html" class="footer-link">
+        Encomendas
+      </a>
+
+      <span class="copyright">
+        © 2026 BlackFeather Coffee
+      </span>
+    </footer>
+
+    <!-- CARRINHO -->
+
+    <div
+      class="cart-overlay"
+      id="cart-overlay"
+      hidden
+    ></div>
+
+    <aside
+      class="cart-drawer"
+      id="cart-drawer"
+      aria-hidden="true"
+      aria-labelledby="cart-title"
+    >
+      <header class="cart-drawer-header">
+        <h2 id="cart-title">
+          Seu pedido
+        </h2>
+
+        <button
+          class="cart-close"
+          id="cart-close"
+          aria-label="Fechar carrinho"
+        >
+          ×
+        </button>
+      </header>
+
+      <div
+        class="cart-items"
+        id="cart-items"
+      ></div>
+
+      <footer class="cart-drawer-footer">
+        <div class="cart-total">
+          <span>Total</span>
+
+          <strong id="cart-total">
+            R$ 0,00
+          </strong>
+        </div>
+
+        <button
+          class="cart-checkout"
+          id="cart-checkout"
+          disabled
+        >
+          Finalizar pedido
+        </button>
+      </footer>
+    </aside>
+
+    <div
+      class="toast"
+      id="toast"
+      role="status"
+      aria-live="polite"
+    ></div>
+
+    <script
+      type="module"
+      src="./src/main.js"
+    ></script>
+  </body>
+</html>
